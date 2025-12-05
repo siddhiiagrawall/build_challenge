@@ -1,0 +1,15 @@
+date,amount,product,customer,region
+2025-12-05 20:03:12,129.50,WidgetA,Customer18,APAC
+2025-12-05 19:58:44,87.20,WidgetB,Customer02,NA
+2025-12-05 20:17:09,45.10,WidgetC,Customer11,EMEA
+2025-12-04 15:22:31,72.90,WidgetA,Customer07,NA
+2025-12-03 10:11:05,33.40,WidgetC,Customer04,APAC
+2025-11-29 09:44:56,58.60,WidgetB,Customer13,EMEA
+2025-11-21 14:08:32,101.20,WidgetA,Customer01,APAC
+2025-10-30 18:27:19,66.75,WidgetB,Customer16,NA
+2025-10-12 13:51:42,120.00,WidgetC,Customer22,EMEA
+2025-09-07 17:06:05,49.30,WidgetA,Customer06,APAC
+2025-09-03 08:39:21,82.10,WidgetB,Customer10,NA
+2025-08-18 12:14:11,57.25,WidgetC,Customer03,APAC
+2025-08-02 19:46:20,91.00,WidgetA,Customer09,EMEA
+2025-07-25 10:30:55,75.40,WidgetB,Customer14,NA
